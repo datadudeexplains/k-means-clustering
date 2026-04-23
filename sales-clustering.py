@@ -47,7 +47,7 @@ df = generate_data()
 
 # 2. Sidebar Controls
 st.sidebar.header("Model Parameters")
-k_value = st.sidebar.slider("Select value for K (Clusters)", min_value=2, max_value=6, value=3)
+k_value = st.sidebar.slider("Select value for K (Clusters)", min_value=2, max_value=6, value=2)
 
 # 3. K-Means Logic
 X = df[['Units', 'Price']]
